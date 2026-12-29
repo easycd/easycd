@@ -59,6 +59,14 @@
 <a href="mailto:kimjewon789@gmail.com"><img height="30" src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/easycd"><img height="30" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
 
+<details>
+<summary>이 저장소의 시스템 아키텍처</summary>
+<br/>
+<img src="docs/architecture.png" width="100%" alt="프로필 저장소 시스템 아키텍처"/>
+</details>
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,55:2e1065,100:0d1117&height=120&section=footer" width="100%"/>
 
 </div>
